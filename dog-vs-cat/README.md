@@ -1,16 +1,61 @@
-# React + Vite
+# Dog vs Cat Image Classification
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple end-to-end deep learning project that classifies images of dogs and cats using a custom CNN built with PyTorch, served via a Flask API, and consumed by a React frontend.
 
-Currently, two official plugins are available:
+This project is intended as a **learning and showcase project**, demonstrating the full workflow from model training to deployment.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Features
+- Custom CNN trained from scratch using PyTorch
+- Image preprocessing with `torchvision.transforms.v2`
+- REST API built using Flask
+- Frontend built with React (drag & drop image upload)
+- Real-time prediction with confidence score
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
+- **Model**: PyTorch
+- **Backend**: Flask, Flask-CORS
+- **Frontend**: React (Vite)
+- **Image Processing**: OpenCV
+- **Language**: Python, JavaScript
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Model Performance
+- Training Accuracy: ~96%
+- Validation Accuracy (on a separate unseen dataset): ~74%
+
+> Note: The gap between training and validation accuracy highlights overfitting and is acknowledged as a learning outcome of this project.
+
+---
+
+## Project Structure
+Dog-Vs-Cat/
+│
+├── model.py # CNN architecture
+├── train.ipynb # Model training notebook
+├── app.py # Flask API for inference
+├── frontend/ # React frontend
+└── README.md
+
+
+---
+
+## How It Works
+1. User uploads an image through the React UI
+2. Image is sent to Flask backend via API
+3. The trained PyTorch model performs inference
+4. Prediction (Dog/Cat) with confidence is returned and displayed
+
+---
+
+## Disclaimer
+This project is built for **learning and demonstration purposes** and is not production-ready. Future improvements may include better generalization using data augmentation and transfer learning.
+
+---
+
+## Author
+Gowtham
