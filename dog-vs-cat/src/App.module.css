@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-image: linear-gradient(to bottom,#000,#11171a,#0f1216);
+    padding-bottom: 5%;
+}
+
+.container .model{
+    color: #858b8f;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    /* margin-bottom: 1%; */
+    margin-top: 2%;
+}

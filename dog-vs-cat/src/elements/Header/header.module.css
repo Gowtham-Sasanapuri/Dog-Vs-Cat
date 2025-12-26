@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    width: 100%;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 24px;
+    font-weight: bold;
+    /* border: 1px solid red; */
+    padding-left: 5%;
+    padding-right: 5%;
+
+}
+
+.logoDiv{
+    display: flex;
+    /* border: 1px solid red; */
+    width: 12rem;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 3rem;
+}
+
+.logoImg{
+    height: 100%;
+    width: 25%;
+    background-color: #1cb7da;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo{
+    height: 50%;
+    width: auto;
+    /* background-color: brown; */
+}
+
+.logoDiv p{
+    /* border: 1px solid red; */
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.GitHub{
+    /* border: 1px solid #ffffff; */
+    display: flex;
+    align-items: center;
+    width: 6.5rem;
+    justify-content: space-evenly;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    height: 3rem;
+    border-radius: 15px;
+}
+
+.GitHub:hover{
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 8px #fdfdfd);
+}
+
+.GitHub p{
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.githubLogo img{
+    color: #ffffff;
+}

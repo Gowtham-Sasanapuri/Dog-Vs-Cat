@@ -1,0 +1,141 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.content {
+	/* border: 1px solid red; */
+	width: 100%;
+	margin-top: 3%;
+}
+
+.power {
+	text-align: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 15%;
+	border: 1px solid rgb(53, 55, 54);
+	position: relative;
+	left: 50%;
+	transform: translateX(-50%);
+	height: 30px;
+	border-radius: 20px;
+}
+
+.power p {
+	color: #5b697f;
+}
+
+.power div {
+	height: 10px;
+	width: 10px;
+	border: 1px solid rgb(51, 206, 51);
+	margin-right: 5%;
+	border-radius: 50%;
+	background-color: rgb(51, 206, 51);
+	animation: glow 3s ease-in-out infinite;
+}
+
+@keyframes glow {
+	0% {
+		box-shadow: 0 0 5px rgb(7, 241, 7);
+		opacity: 0.5;
+	}
+	50% {
+		box-shadow: 0 0 20px rgb(0, 255, 0);
+		opacity: 1;
+	}
+	100% {
+		box-shadow: 0 0 5px rgb(0, 240, 0);
+		opacity: 0.5;
+	}
+}
+
+.heading {
+	/* border: 1px solid blue; */
+	width: 30%;
+	text-align: center;
+	position: relative;
+	left: 50%;
+	transform: translateX(-50%);
+	margin-top: 1%;
+	line-height: 4.5rem;
+}
+
+.heading p {
+	color: #ffffff;
+	font-size: 3.5rem;
+	width: fit-content;
+	/* border: 1px solid gray; */
+	position: relative;
+	left: 50%;
+	transform: translateX(-50%);
+	margin-top: 1%;
+	font-weight: 1000;
+}
+
+.heading p.sub {
+	background-image: linear-gradient(to right, #24d1cd, #1fbbd9, #1aaae0);
+	background-clip: text;
+	color: transparent;
+	border: 1px solid #1aaae0;
+	width: 100%;
+	border-radius: 12px;
+	box-shadow: 0 0 1px rgba(26, 170, 224, 0.8), 0 0 2px rgba(26, 170, 224, 0.5),
+		0 0 35px rgba(26, 170, 224, 0.3);
+}
+
+.description {
+    /* border: 1px solid green; */
+    width: 40%;
+    text-align: center;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 1%;
+    line-height: 2rem;
+}
+
+.description p {
+    color: #b6b5b5;
+    font-size: 1.35rem;
+    font-weight: 500;
+}
+
+.features{
+    width: 60%;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 2%;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+.features > div{
+    border: 1px solid rgb(55, 60, 60);
+    width: 22%;
+    display: flex;
+    height: 4rem;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 15px;
+    transition: box-shadow 0.3s ease-in-out;
+
+}
+
+.features>div:hover{
+    box-shadow: 0 0 1px rgba(26, 170, 224, 0.8), 0 0 2px rgba(26, 170, 224, 0.5),
+    0 0 30px rgba(26, 170, 224, 0.3);
+    transition: box-shadow 0.3s ease-in-out;
+}
+
+.features>div>div.feature p{
+    color: #ffffff;
+    font-weight: 300;
+    font-size: 0.9rem;
+}
